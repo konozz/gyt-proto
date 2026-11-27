@@ -1,6 +1,6 @@
 syntax = "proto3";
 
-option go_package = "github.com/zyfy29/gyt-proto/login;login";
+option go_package = "github.com/konozz/gyt-proto/login;login";
 
 message LoginRequest {
   string username = 1;
